@@ -197,13 +197,6 @@ fun NumField(label: String, value: String, onChange: (String) -> Unit, modifier:
 }
 
 @Composable
-fun Badge(action: String, size: Int = 30) {
-    Box(Modifier.clip(RoundedCornerShape(12.dp)).background(actColor(action)).padding(horizontal = 16.dp, vertical = 6.dp)) {
-        Text(action, color = Color.White, fontSize = size.sp, fontWeight = FontWeight.ExtraBold)
-    }
-}
-
-@Composable
 fun Muted(text: String, size: Int = 12) =
     Text(text, fontSize = size.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
 
