@@ -186,6 +186,7 @@ fun fundReason(f: Fundamentals?): Reason? {
     f.earningsGrowth?.let {
         if (it > 0.10) { s++; bits.add("earnings growth ${"%.0f".format(it * 100)}%") }
         else if (it < 0) { s--; bits.add("earnings shrinking ${"%.0f".format(it * 100)}%") }
+        Unit
     }
     f.debtToEquity?.let { if (it > 200) { s--; bits.add("high debt (D/E ${"%.0f".format(it)})") } }
     f.pe?.let {
